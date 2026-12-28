@@ -23,3 +23,7 @@ p { max-width:82ch; }
 footer { padding:34px 24px; border-top:1px solid var(--line); color:var(--muted); text-align:center; font-size:.9rem; }
 @media (max-width:680px) { body{font-size:16px}.hero{padding-top:44px;align-items:flex-start;gap:18px}.mark{width:82px;height:82px;border-radius:23px;font-size:2.5rem}.mark b{font-size:.7rem;right:-5px;bottom:1px;border-width:2px}.eyebrow{font-size:.75rem;letter-spacing:.11em}.trust{display:none}article{border-radius:22px}h2{font-size:1.65rem} }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+/* Neutral information for existing installations. */
+.hero { display:block; }
+.withdrawal-note { margin:1rem 0; font-size:.95rem; line-height:1.55; }
